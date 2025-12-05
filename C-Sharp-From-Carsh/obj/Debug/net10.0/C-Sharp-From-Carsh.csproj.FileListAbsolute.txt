@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/bin/Debug/net10.0/C-Sharp-From-Carsh
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/bin/Debug/net10.0/C-Sharp-From-Carsh.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/bin/Debug/net10.0/C-Sharp-From-Carsh.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/bin/Debug/net10.0/C-Sharp-From-Carsh.dll
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/bin/Debug/net10.0/C-Sharp-From-Carsh.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.dll
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/refint/C-Sharp-From-Carsh.dll
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/C-Sharp-From-Carsh.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/C-Sharp-From-Crash/C-Sharp-From-Carsh/obj/Debug/net10.0/ref/C-Sharp-From-Carsh.dll
